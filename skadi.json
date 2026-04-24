@@ -1,6 +1,6 @@
 {
-    "name": "Skadi — Abyssal Tide",
-    "description": "Arknights Skadi theme. Deep ocean palette with cyan light rays. DARK MODE REQUIRED.",
+    "name": "Skadi the Corrupting Heart — Abyssal Reverie",
+    "description": "Arknights Skadi the Corrupting Heart theme. Silver-white ocean reverie with deep blue and crimson accents. LIGHT MODE REQUIRED.",
     "authors": [
         {
             "name": "EMAG"
@@ -9,182 +9,182 @@
     "spec": 2,
     "semanticColors": {
         "HEADER_PRIMARY": [
-            "#C8E8F0"
+            "#0A0C12"
         ],
         "HEADER_SECONDARY": [
-            "#2ABCD4"
+            "#1A6AE0"
         ],
         "TEXT_NORMAL": [
-            "#A8D8E8"
+            "#1A1E2A"
         ],
         "TEXT_MUTED": [
-            "#3A7A8A"
+            "#6A7A9A"
         ],
         "TEXT_LINK": [
-            "#5DDDF0"
+            "#2A8AF8"
         ],
         "TEXT_DANGER": [
-            "#CC2A3A"
+            "#E03A7A"
         ],
         "INTERACTIVE_NORMAL": [
-            "#4AAABB"
+            "#2A4A8A"
         ],
         "INTERACTIVE_HOVER": [
-            "#5DDDF0"
+            "#2A8AF8"
         ],
         "INTERACTIVE_ACTIVE": [
-            "#8EEEF8"
+            "#4AAEFF"
         ],
         "INTERACTIVE_MUTED": [
-            "#2A4A55"
+            "#8A9ABB"
         ],
         "BACKGROUND_PRIMARY": [
-            "#041820"
+            "#F0F2F8"
         ],
         "BACKGROUND_SECONDARY": [
-            "#062030"
+            "#E4E8F4"
         ],
         "BACKGROUND_SECONDARY_ALT": [
-            "#031218"
+            "#F8F9FC"
         ],
         "BACKGROUND_TERTIARY": [
-            "#051C28"
+            "#DDE2EE"
         ],
         "BACKGROUND_ACCENT": [
-            "#0A4A5A"
+            "#1A6AE0"
         ],
         "BACKGROUND_FLOATING": [
-            "#020E14"
+            "#FFFFFF"
         ],
         "BACKGROUND_MOBILE_PRIMARY": [
-            "#041820"
+            "#F0F2F8"
         ],
         "BACKGROUND_MOBILE_SECONDARY": [
-            "#062030"
+            "#E4E8F4"
         ],
         "BACKGROUND_NESTED_FLOATING": [
-            "#062030"
+            "#E4E8F4"
         ],
         "BACKGROUND_MENTIONED": [
-            "#0A3A5040"
+            "#2A8AF820"
         ],
         "BACKGROUND_MESSAGE_HOVER": [
-            "#062030"
+            "#DDE2EE50"
         ],
         "BACKGROUND_MODIFIER_HOVER": [
-            "#0A3A5030"
+            "#C8D0E030"
         ],
         "BACKGROUND_MODIFIER_ACTIVE": [
-            "#0A4A5A40"
+            "#1A6AE020"
         ],
         "BACKGROUND_MODIFIER_SELECTED": [
-            "#0A4A5A"
+            "#1A6AE030"
         ],
         "BACKGROUND_MODIFIER_ACCENT": [
-            "#062A3A"
+            "#DDE2EE"
         ],
         "SPOILER_HIDDEN_BACKGROUND": [
-            "#062A3A"
+            "#C8D0E0"
         ],
         "SPOILER_REVEALED_BACKGROUND": [
             "transparent"
         ],
         "CHANNELTEXTAREA_BACKGROUND": [
-            "#062A3A"
+            "#FFFFFF"
         ],
         "CHANNEL_TEXT_AREA_PLACEHOLDER": [
-            "#3A7A8A"
+            "#8A9ABB"
         ],
         "CHAT_BACKGROUND": [
-            "#041820"
+            "#F0F2F8"
         ],
         "CHANNELS_DEFAULT": [
-            "#6AAABB"
+            "#4A5A7A"
         ],
         "CHANNEL_ICON": [
-            "#4AAABB"
+            "#4A6AAA"
         ],
         "SCROLLBAR_THIN_THUMB": [
-            "#0A3A4A"
+            "#C8D0E0"
         ],
         "SCROLLBAR_THIN_TRACK": [
             "transparent"
         ],
         "SCROLLBAR_AUTO_THUMB": [
-            "#0A3A4A"
+            "#C8D0E0"
         ],
         "SCROLLBAR_AUTO_TRACK": [
-            "#062030"
+            "#E4E8F4"
         ],
         "KEYBOARD": [
-            "#041820"
+            "#F0F2F8"
         ]
     },
     "rawColors": {
-        "PRIMARY_100": "#E8F8FF",
-        "PRIMARY_200": "#C8E8F0",
-        "PRIMARY_300": "#A8D8E8",
-        "PRIMARY_360": "#6AAABB",
-        "PRIMARY_400": "#4A8A9A",
-        "PRIMARY_500": "#2A5A6A",
-        "PRIMARY_600": "#041820",
-        "PRIMARY_630": "#062030",
-        "PRIMARY_660": "#031218",
-        "PRIMARY_700": "#051C28",
-        "PRIMARY_800": "#020E14",
-        "BRAND_260": "#8EEEF8",
-        "BRAND_300": "#70E8F5",
-        "BRAND_330": "#5DDDF0",
-        "BRAND_345": "#4AD4E8",
-        "BRAND_360": "#3ACADE",
-        "BRAND_400": "#2ABCD4",
-        "BRAND_430": "#20AABF",
-        "BRAND_460": "#1A9AAE",
-        "BRAND_500": "#1A8FAA",
-        "BRAND_530": "#157A92",
-        "BRAND_560": "#106A80",
-        "BRAND_600": "#0C5A6E",
-        "BRAND_630": "#0A4A5A",
-        "BRAND_660": "#083A48",
-        "BRAND_700": "#062A36",
-        "RED_260": "#FF4A5A",
-        "RED_300": "#EE3A4A",
-        "RED_330": "#E03A4A",
-        "RED_345": "#D03040",
-        "RED_360": "#CC2A3A",
-        "RED_400": "#B82030",
-        "RED_430": "#A81A28",
-        "RED_460": "#981520",
-        "RED_500": "#881018",
-        "RED_560": "#700C14",
-        "RED_600": "#600A10",
-        "GREEN_260": "#5DDDF0",
-        "GREEN_300": "#4AD4E8",
-        "GREEN_345": "#2ABCD4",
-        "GREEN_360": "#1A9AAE",
-        "GREEN_500": "#106A80",
-        "GREEN_560": "#0A4A5A",
-        "BLUE_260": "#8EEEF8",
-        "BLUE_300": "#70E8F5",
-        "BLUE_345": "#5DDDF0",
-        "BLUE_360": "#3ACADE",
-        "BLUE_500": "#1A8FAA",
-        "BLUE_560": "#0A4A5A",
-        "ORANGE_260": "#E87080",
-        "ORANGE_300": "#D85A6A",
-        "ORANGE_345": "#CC2A3A",
-        "ORANGE_360": "#B82030",
-        "ORANGE_500": "#881018",
-        "YELLOW_260": "#C8E8F0",
-        "YELLOW_300": "#A8D8E8",
-        "YELLOW_345": "#6AAABB",
-        "YELLOW_360": "#4AAABB",
-        "YELLOW_500": "#2A5A6A",
-        "WHITE_500": "#E8F8FF"
+        "PRIMARY_100": "#0A0C12",
+        "PRIMARY_200": "#141820",
+        "PRIMARY_300": "#2A3040",
+        "PRIMARY_360": "#4A5A7A",
+        "PRIMARY_400": "#6A7A9A",
+        "PRIMARY_500": "#8A9ABB",
+        "PRIMARY_600": "#F0F2F8",
+        "PRIMARY_630": "#E4E8F4",
+        "PRIMARY_660": "#F8F9FC",
+        "PRIMARY_700": "#DDE2EE",
+        "PRIMARY_800": "#FFFFFF",
+        "BRAND_260": "#82CCFF",
+        "BRAND_300": "#6ABBFF",
+        "BRAND_330": "#4AAEFF",
+        "BRAND_345": "#3AA0F8",
+        "BRAND_360": "#2A8AF8",
+        "BRAND_400": "#2278E0",
+        "BRAND_430": "#1A6AE0",
+        "BRAND_460": "#155AC8",
+        "BRAND_500": "#124CB0",
+        "BRAND_530": "#0E3E98",
+        "BRAND_560": "#0A3280",
+        "BRAND_600": "#082868",
+        "BRAND_630": "#061E50",
+        "BRAND_660": "#041438",
+        "BRAND_700": "#020C20",
+        "RED_260": "#FF7AAA",
+        "RED_300": "#F56A9A",
+        "RED_330": "#EE5A8A",
+        "RED_345": "#E84A80",
+        "RED_360": "#E03A7A",
+        "RED_400": "#D02A6A",
+        "RED_430": "#C0205A",
+        "RED_460": "#B0184E",
+        "RED_500": "#A01040",
+        "RED_560": "#800C32",
+        "RED_600": "#700A28",
+        "GREEN_260": "#4AAEFF",
+        "GREEN_300": "#3AA0F8",
+        "GREEN_345": "#2A8AF8",
+        "GREEN_360": "#1A6AE0",
+        "GREEN_500": "#0A3280",
+        "GREEN_560": "#061E50",
+        "BLUE_260": "#9A7AE0",
+        "BLUE_300": "#8A6AD0",
+        "BLUE_345": "#7A5AC8",
+        "BLUE_360": "#6A4AB8",
+        "BLUE_500": "#4A2A98",
+        "BLUE_560": "#341880",
+        "ORANGE_260": "#F07AAA",
+        "ORANGE_300": "#E06A9A",
+        "ORANGE_345": "#E03A7A",
+        "ORANGE_360": "#C82A6A",
+        "ORANGE_500": "#901840",
+        "YELLOW_260": "#C8D8F8",
+        "YELLOW_300": "#B0C8F0",
+        "YELLOW_345": "#8AAAE0",
+        "YELLOW_360": "#6A8AC8",
+        "YELLOW_500": "#2A5AAA",
+        "WHITE_500": "#FFFFFF"
     },
     "background": {
-        "url": "https://i.postimg.cc/zX7Rhydv/skadi-bunny.jpg",
-        "alpha": 0.50,
-        "color": "#041820"
+        "url": "https://i.postimg.cc/FFkKmDdT/skadi-bunny.webp",
+        "alpha": 0.85,
+        "color": "#F0F2F8"
     }
 }
