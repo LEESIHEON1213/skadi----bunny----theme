@@ -1,6 +1,6 @@
 {
     "name": "Skadi the Corrupting Heart — Abyssal Reverie",
-    "description": "Arknights Skadi the Corrupting Heart theme. Silver-white ocean reverie with deep blue and crimson accents. LIGHT MODE REQUIRED.",
+    "description": "Arknights Skadi the Corrupting Heart theme. Silver ocean reverie with deep blue and crimson accents. DARK MODE REQUIRED.",
     "authors": [
         {
             "name": "EMAG"
@@ -9,129 +9,129 @@
     "spec": 2,
     "semanticColors": {
         "HEADER_PRIMARY": [
-            "#0A0C12"
+            "#E0E8F8"
         ],
         "HEADER_SECONDARY": [
-            "#1A6AE0"
+            "#2A8AF8"
         ],
         "TEXT_NORMAL": [
-            "#1A1E2A"
+            "#C8D8F0"
         ],
         "TEXT_MUTED": [
-            "#6A7A9A"
+            "#4A5A8A"
         ],
         "TEXT_LINK": [
-            "#2A8AF8"
+            "#4AAEFF"
         ],
         "TEXT_DANGER": [
             "#E03A7A"
         ],
         "INTERACTIVE_NORMAL": [
-            "#2A4A8A"
+            "#5A7ABB"
         ],
         "INTERACTIVE_HOVER": [
-            "#2A8AF8"
-        ],
-        "INTERACTIVE_ACTIVE": [
             "#4AAEFF"
         ],
+        "INTERACTIVE_ACTIVE": [
+            "#82CCFF"
+        ],
         "INTERACTIVE_MUTED": [
-            "#8A9ABB"
+            "#2A3050"
         ],
         "BACKGROUND_PRIMARY": [
-            "#F0F2F8"
+            "#080C18"
         ],
         "BACKGROUND_SECONDARY": [
-            "#E4E8F4"
+            "#0C1220"
         ],
         "BACKGROUND_SECONDARY_ALT": [
-            "#F8F9FC"
+            "#060A14"
         ],
         "BACKGROUND_TERTIARY": [
-            "#DDE2EE"
+            "#0A1018"
         ],
         "BACKGROUND_ACCENT": [
-            "#1A6AE0"
+            "#0A2A6A"
         ],
         "BACKGROUND_FLOATING": [
-            "#FFFFFF"
+            "#04080E"
         ],
         "BACKGROUND_MOBILE_PRIMARY": [
-            "#F0F2F8"
+            "#080C18"
         ],
         "BACKGROUND_MOBILE_SECONDARY": [
-            "#E4E8F4"
+            "#0C1220"
         ],
         "BACKGROUND_NESTED_FLOATING": [
-            "#E4E8F4"
+            "#0C1220"
         ],
         "BACKGROUND_MENTIONED": [
-            "#2A8AF820"
+            "#0A2A6A40"
         ],
         "BACKGROUND_MESSAGE_HOVER": [
-            "#DDE2EE50"
+            "#0C122020"
         ],
         "BACKGROUND_MODIFIER_HOVER": [
-            "#C8D0E030"
+            "#1A2A5030"
         ],
         "BACKGROUND_MODIFIER_ACTIVE": [
-            "#1A6AE020"
+            "#1A3A7040"
         ],
         "BACKGROUND_MODIFIER_SELECTED": [
-            "#1A6AE030"
+            "#0A2A6A"
         ],
         "BACKGROUND_MODIFIER_ACCENT": [
-            "#DDE2EE"
+            "#0C1A3A"
         ],
         "SPOILER_HIDDEN_BACKGROUND": [
-            "#C8D0E0"
+            "#0C1A3A"
         ],
         "SPOILER_REVEALED_BACKGROUND": [
             "transparent"
         ],
         "CHANNELTEXTAREA_BACKGROUND": [
-            "#FFFFFF"
+            "#0C1A3A"
         ],
         "CHANNEL_TEXT_AREA_PLACEHOLDER": [
-            "#8A9ABB"
+            "#4A5A8A"
         ],
         "CHAT_BACKGROUND": [
-            "#F0F2F8"
+            "#080C18"
         ],
         "CHANNELS_DEFAULT": [
-            "#4A5A7A"
+            "#6A8ABB"
         ],
         "CHANNEL_ICON": [
-            "#4A6AAA"
+            "#5A7ABB"
         ],
         "SCROLLBAR_THIN_THUMB": [
-            "#C8D0E0"
+            "#1A2A5A"
         ],
         "SCROLLBAR_THIN_TRACK": [
             "transparent"
         ],
         "SCROLLBAR_AUTO_THUMB": [
-            "#C8D0E0"
+            "#1A2A5A"
         ],
         "SCROLLBAR_AUTO_TRACK": [
-            "#E4E8F4"
+            "#0C1220"
         ],
         "KEYBOARD": [
-            "#F0F2F8"
+            "#080C18"
         ]
     },
     "rawColors": {
-        "PRIMARY_100": "#0A0C12",
-        "PRIMARY_200": "#141820",
-        "PRIMARY_300": "#2A3040",
-        "PRIMARY_360": "#4A5A7A",
-        "PRIMARY_400": "#6A7A9A",
-        "PRIMARY_500": "#8A9ABB",
-        "PRIMARY_600": "#F0F2F8",
-        "PRIMARY_630": "#E4E8F4",
-        "PRIMARY_660": "#F8F9FC",
-        "PRIMARY_700": "#DDE2EE",
-        "PRIMARY_800": "#FFFFFF",
+        "PRIMARY_100": "#F0F4FF",
+        "PRIMARY_200": "#E0E8F8",
+        "PRIMARY_300": "#C8D8F0",
+        "PRIMARY_360": "#8AAAD8",
+        "PRIMARY_400": "#5A7ABB",
+        "PRIMARY_500": "#2A4A8A",
+        "PRIMARY_600": "#080C18",
+        "PRIMARY_630": "#0C1220",
+        "PRIMARY_660": "#060A14",
+        "PRIMARY_700": "#0A1018",
+        "PRIMARY_800": "#04080E",
         "BRAND_260": "#82CCFF",
         "BRAND_300": "#6ABBFF",
         "BRAND_330": "#4AAEFF",
@@ -177,14 +177,14 @@
         "ORANGE_500": "#901840",
         "YELLOW_260": "#C8D8F8",
         "YELLOW_300": "#B0C8F0",
-        "YELLOW_345": "#8AAAE0",
+        "YELLOW_345": "#8AAAD8",
         "YELLOW_360": "#6A8AC8",
-        "YELLOW_500": "#2A5AAA",
-        "WHITE_500": "#FFFFFF"
+        "YELLOW_500": "#2A4A8A",
+        "WHITE_500": "#F0F4FF"
     },
     "background": {
-        "url": "https://i.postimg.cc/FFkKmDdT/skadi-bunny.webp",
-        "alpha": 0.85,
-        "color": "#F0F2F8"
+        "url": "https://i.postimg.cc/pVJ69tFS/skadi.jpg",
+        "alpha": 0.50,
+        "color": "#080C18"
     }
 }
